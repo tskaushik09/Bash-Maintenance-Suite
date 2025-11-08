@@ -1,5 +1,5 @@
 #!/bin/bash
-# System Update and Cleanup - Day 2
+# Update and Cleanup Script
 if command -v apt >/dev/null 2>&1; then
   sudo apt update -y && sudo apt upgrade -y
   sudo apt autoremove -y && sudo apt clean

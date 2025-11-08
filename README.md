@@ -9,22 +9,22 @@
 ---
 
 ## 🎯 Objective
-In this project, I created a set of Bash scripts to automate common Linux system maintenance work like taking backups, running updates, cleaning temp files, and monitoring logs.  
-All the scripts are integrated into one main menu so that each operation can be run easily from a single place.
+I created a set of Bash scripts to automate common Linux maintenance work like backups, updates, and log monitoring.  
+All scripts are combined into a menu-driven interface for easy use.
 
 ---
 
-## 🗂️ Files Included
-| File Name | Description |
-|------------|-------------|
-| **backup.sh** | Creates a compressed backup of the Documents folder and saves it inside the Backups directory. |
-| **update_cleanup.sh** | Updates the system, removes old packages, and cleans temporary files. |
-| **log_monitor.sh** | Scans system logs for errors or warnings and stores results in `log_alerts.txt`. |
-| **menu.sh** | Provides a menu-driven interface to run all scripts from one place. |
+## 🗂️ Files
+| File | Description |
+|------|--------------|
+| backup.sh | Creates compressed backup of Documents folder |
+| update_cleanup.sh | Updates system and cleans temporary files |
+| log_monitor.sh | Scans logs for warnings/errors |
+| menu.sh | Main menu interface for all scripts |
 
 ---
 
-## 🧩 How to Run
-### Step 1: Make all scripts executable
+## 🧩 Run Instructions
 ```bash
 chmod +x *.sh
+./menu.sh

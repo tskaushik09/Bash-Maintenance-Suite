@@ -1,5 +1,5 @@
 #!/bin/bash
-# Backup Script - Day 1
+# Backup Script
 BACKUP_SRC="$HOME/Documents"
 BACKUP_DEST="$HOME/Backups"
 DATE=$(date +%F_%H-%M-%S)
